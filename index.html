@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Earth - Plant a Tree</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="javascript" href="./plant.js" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Green Earth</div>
+    <nav>
+      <ul>
+        <li><a href="#">World</a></li>
+        <li><a href="#">Journey</a></li>
+        <li><a href="#">Global Impact</a></li>
+      </ul>
+    </nav>
+    <button class="donate-btn">Donate a Tree</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Plant a Tree, Grow a Future</h1>
+    <p>Join us in making the planet greener and leaving a legacy for future generations.</p>
+    <button class="yellow-btn">Gift a Tree</button>
+  </section>
+
+  <!-- Tree Selection -->
+  <section class="tree-section">
+    <aside class="categories">
+      <h3>Categories</h3>
+      <ul>
+        <li>Fruit Trees</li>
+        <li>Shade Trees</li>
+        <li>Native Trees</li>
+        <li>Flowering Trees</li>
+        <li>Medicinal Trees</li>
+        <li>Rare Trees</li>
+        <li>Urban Trees</li>
+        <li>Aromatic Trees</li>
+      </ul>
+    </aside>
+
+   <div class="cards">
+  <div class="tree-card" data-category="fruit">
+    <div class="image"></div>
+    <h4>Mango Tree</h4>
+    <button>Add to Cart</button>
+  </div>
+  <div class="tree-card" data-category="shade">
+    <div class="image"></div>
+    <h4>Neem Tree</h4>
+    <button>Add to Cart</button>
+  </div>
+  <div class="tree-card" data-category="shade">
+    <div class="image"></div>
+    <h4>Banyan Tree</h4>
+    <button>Add to Cart</button>
+  </div>
+  <div class="tree-card" data-category="native">
+    <div class="image"></div>
+    <h4>Ashok Tree</h4>
+    <button>Add to Cart</button>
+  </div>
+  <div class="tree-card" data-category="flowering">
+    <div class="image"></div>
+    <h4>Gulmohar Tree</h4>
+    <button>Add to Cart</button>
+  </div>
+  <div class="tree-card" data-category="sacred">
+    <div class="image"></div>
+    <h4>Peepal Tree</h4>
+    <button>Add to Cart</button>
+  </div>
+</div>
+
+
+    <aside class="cart">
+      <h3>Your Cart</h3>
+      <ul id="cart-list"></ul>
+      <p>Total: <span id="cart-total">0</span> Trees</p>
+    </aside>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="about-image"></div>
+    <div class="about-text">
+      <h2>About the Campaign</h2>
+      <p>
+        Green Earth’s initiative aims to restore forests and improve biodiversity by planting trees across urban and rural landscapes. Every tree you gift contributes to cleaner air, fertile soil, and a healthier ecosystem. Together, we can make a lasting change for future generations.
+      </p>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section class="impact">
+    <div class="impact-card">
+      <h2>500K+</h2>
+      <p>Trees Planted</p>
+    </div>
+    <div class="impact-card">
+      <h2>120+</h2>
+      <p>Communities Reached</p>
+    </div>
+    <div class="impact-card">
+      <h2>30+</h2>
+      <p>Countries Impacted</p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact">
+    <h2>Plant a Tree Today</h2>
+    <form id="tree-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <input type="text" placeholder="Your Location" required />
+      <button type="submit">Donate Now</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Green Earth. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
