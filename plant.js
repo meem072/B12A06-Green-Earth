@@ -25,7 +25,7 @@ document.getElementById("tree-form").addEventListener("submit", function(e) {
 });
 
 
-buttons.forEach(btn => {
+
   btn.addEventListener("click", () => {
     const treeName = btn.previousElementSibling.textContent;
     const li = document.createElement("li");
@@ -35,5 +35,6 @@ buttons.forEach(btn => {
     total++;
     cartTotal.textContent = total;
   });
-});
+
+  
 
